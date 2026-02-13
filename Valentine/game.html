@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Game • She Chose Me(ga)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar" role="navigation">
+    <div class="nav-inner">
+      <div class="brand">Love Arcade ❤️</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="game.html" aria-current="page">Game</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="game">
+    <div class="game-header">
+      <h2>Keep the Love Bouncing!</h2>
+      <div class="game-controls">
+        <span class="badge" id="bounceBadge">Bounces: 0 / 20</span>
+        <button id="startBtn" class="btn primary">Start</button>
+      </div>
+    </div>
+    
+    <div style="position: relative; display: flex; justify-content: center;">
+      <canvas id="gameCanvas" width="400" height="600" aria-label="Arcade love game"></canvas>
+      
+      <!-- Pop-up messages -->
+      <div id="game-overlay" style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(0,0,0,0.9); padding: 30px; border-radius: 20px; border: 2px solid var(--pink); text-align: center; z-index: 100; width: 80%; max-width: 300px;">
+        <h3 id="overlay-title" style="color: var(--pink); margin-bottom: 15px;"></h3>
+        <p id="overlay-msg" style="margin-bottom: 20px;"></p>
+        <div style="display: flex; gap: 10px; justify-content: center;">
+          <button id="restartBtn" class="btn outline small">Try Again ❤️</button>
+          <button id="nextPageBtn" class="btn primary small" style="display: none;">Lanjutt ❤️</button>
+        </div>
+      </div>
+    </div>
+
+    <p style="color: var(--muted); margin-top: 20px; text-align: center;">Move the paddle with your finger (mobile) or mouse/arrows (desktop). Reach 20 bounces to win!</p>
+  </main>
+
+  <footer class="footer">
+    <p>Always and Forever ❤️</p>
+  </footer>
+
+  <script src="js/music-controller.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

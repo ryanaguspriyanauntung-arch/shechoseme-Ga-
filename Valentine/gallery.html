@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery • She Chose Me(ga)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar" role="navigation">
+    <div class="nav-inner">
+      <div class="brand">Our Memories ❤️</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="game.html">Game</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="gallery">
+    <div class="gallery-header">
+      <h2>Every moment with you is a treasure...</h2>
+    </div>
+
+    <div class="grid" id="grid">
+      <div class="photo-item">
+        <img src="assets/images/photo1.jpg" alt="The day we first met and everything changed ❤️" onerror="this.src='https://via.placeholder.com/400x400?text=First+Meeting'"/>
+        <div class="photo-caption">The day we first met...</div>
+      </div>
+      <div class="photo-item">
+        <img src="assets/images/photo2.jpg" alt="That sweet smile I'll never get tired of seeing 😍" onerror="this.src='https://via.placeholder.com/400x400?text=Your+Smile'"/>
+        <div class="photo-caption">Your sweet smile 😍</div>
+      </div>
+      <div class="photo-item">
+        <img src="assets/images/photo3.jpg" alt="Our cozy little dates that mean the world to me ☕" onerror="this.src='https://via.placeholder.com/400x400?text=Cozy+Date'"/>
+        <div class="photo-caption">Our cozy dates ☕</div>
+      </div>
+      <div class="photo-item">
+        <img src="assets/images/photo4.jpg" alt="Laughing until our stomachs hurt together 😂" onerror="this.src='https://via.placeholder.com/400x400?text=Laughing'"/>
+        <div class="photo-caption">Endless laughter 😂</div>
+      </div>
+      <div class="photo-item">
+        <img src="assets/images/photo5.jpg" alt="Watching the sunset and feeling so lucky to have you 🌅" onerror="this.src='https://via.placeholder.com/400x400?text=Sunset'"/>
+        <div class="photo-caption">Lucky to have you 🌅</div>
+      </div>
+      <div class="photo-item">
+        <img src="assets/images/photo6.jpg" alt="To many more memories and adventures with you 🥂" onerror="this.src='https://via.placeholder.com/400x400?text=Future'"/>
+        <div class="photo-caption">To our future 🥂</div>
+      </div>
+    </div>
+
+    <!-- Digital Letter Section -->
+    <section class="letter-section">
+      <h3 style="text-align: center; color: var(--pink); margin-bottom: 20px;">A Special Letter For You</h3>
+      <div class="letter-content" id="digital-letter" contenteditable="true">
+Dear Sayang,
+
+I just wanted to write down how much you mean to me. From the moment we met, my life has been so much brighter. Every laugh we share, every quiet moment, and even the silly arguments make me realize how lucky I am to have you by my side.
+
+You are the kindest, most beautiful person I know, inside and out. Thank you for choosing me, for loving me, and for being exactly who you are.
+
+Happy Valentine's Day, my love. Here's to us! ❤️
+      </div>
+      <p style="text-align: center; color: var(--muted); font-size: 0.8rem; margin-top: 10px;">(You can click and edit this letter!)</p>
+    </section>
+
+    <div style="text-align: center; margin-top: 40px;">
+      <p style="margin-bottom: 20px; font-style: italic;">Ready for a little game, sayang?</p>
+      <a href="game.html" class="btn primary" id="play-game-btn">Play Ball Arcade! 🎮</a>
+    </div>
+
+    <div class="modal" id="carousel" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal-content">
+        <img id="carouselImg" src="" alt="Gallery slide" />
+        <div class="modal-caption" id="carouselCaption"></div>
+        <div class="modal-controls">
+          <button class="modal-btn" id="prevBtn" aria-label="Previous">◄</button>
+          <button class="modal-btn" id="nextBtn" aria-label="Next">►</button>
+        </div>
+        <button class="modal-btn modal-close" id="closeBtn" aria-label="Close">✕</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Always and Forever ❤️</p>
+  </footer>
+
+  <script src="js/music-controller.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

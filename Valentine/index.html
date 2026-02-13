@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>She Chose Me(ga)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar" role="navigation">
+    <div class="nav-inner">
+      <div class="brand">Valentine's Day ❤️</div>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="game.html">Game</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="hero">
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <section class="hero-content">
+      <h1>Will you be my Valentine? ❤️</h1>
+      <p>I have something special for you, my dear...</p>
+      <div class="cta-group">
+        <button id="yes-btn" class="btn primary">YES! 😍</button>
+        <button id="no-btn" class="btn outline">No 🥺</button>
+      </div>
+      <div id="love-message" class="love-message" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with all my heart for you ❤️</p>
+  </footer>
+
+  <script src="js/music-controller.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
